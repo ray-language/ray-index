@@ -207,3 +207,7 @@ hash = "sha256:38bcc0a5b5dba96663caa0d03ee6ac9fdfeaabc3da510631fda48b837064b5bc"
 [0.39.0]
 git = "git+https://github.com/ray-language/elements@v0.39.0"
 hash = "sha256:5ecfdf5ff52dd1963b559e36aaeb7bceebdf3414630f73e4e42974bea7d6a6e0"
+
+[0.40.0]
+git = "git+https://github.com/ray-language/elements@v0.40.0"
+hash = "sha256:cf8835b4610320ed816bd8172760cbcc36f22137f1ba57c7c1c16ec8bc7c112b"
