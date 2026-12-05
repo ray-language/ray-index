@@ -19,3 +19,7 @@ hash = "sha256:8f7316a78b7152adf17de07667abc1e18c98b52d685c79f71b8d0bf78ce564eb"
 [0.3.1]
 git = "git+https://github.com/ray-language/mcp@v0.3.1"
 hash = "sha256:bab959cd6a58baa6ba0950d679db07d0b01230c424099ef1a9623df27a110d79"
+
+[0.3.2]
+git = "git+https://github.com/ray-language/mcp@v0.3.2"
+hash = "sha256:cff657e6a363a9c3d50a3ae869b9a86262b935e5dcf538d70f24ae16e731fbfd"
