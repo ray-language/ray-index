@@ -11,3 +11,7 @@ hash = "sha256:9ebe1e2b9aac2bc89cbaac7ac49e2e84256ce69ad1365afcf75c91a1a34760db"
 [0.2.1]
 git = "git+https://github.com/ray-language/agent@v0.2.1"
 hash = "sha256:396cb1b2ba49c0bc3a49d1b1cccbcf6ccfdb2b6842881e973f6a2a36718a31bb"
+
+[0.2.2]
+git = "git+https://github.com/ray-language/agent@v0.2.2"
+hash = "sha256:b923638eb8488fadc4fe56a022311e5791f893fd86dec0fab19363727dfa2eb8"
